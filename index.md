@@ -1,40 +1,15 @@
 # Política de privacidad de Lex España
 
-Última actualización: 28 de abril de 2026
+Última actualización: 2 de diciembre de 2026.
 
-Lex España es un GPT personalizado orientado a consultar legislación española vigente y jurisprudencia oficial española.
+Lex España es un complemento de ChatGPT publicado por Guillermo Sierra-Maíllo para consultar legislación española y jurisprudencia oficial.
 
-## Datos tratados
+## Consultas
 
-Este GPT puede enviar las consultas del usuario a servicios externos cuando sea necesario para buscar legislación, normativa o jurisprudencia oficial.
+El complemento usa el texto que introduces para elaborar la respuesta y, cuando hay búsqueda disponible, localizar fuentes oficiales. El ZIP contiene instrucciones, sin servidor propio ni conexión MCP. El editor no almacena las consultas en sistemas propios. Para conocer el tratamiento, la conservación y los controles disponibles en ChatGPT, consulta la [política de privacidad de OpenAI](https://openai.com/policies/privacy-policy/) y los ajustes de tu cuenta.
 
-No se solicita ni se almacena intencionadamente información personal del usuario fuera de la propia plataforma ChatGPT.
+## Soporte público
 
-## Finalidad
+Si abres una incidencia, GitHub muestra públicamente el contenido que publiques y tu perfil según su configuración. El editor usa esa información para gestionar el problema. La conservación y los controles de tu cuenta y publicaciones dependen de GitHub. Evita incluir datos personales, expedientes o consultas reales. Puedes editar tus comentarios según las funciones de GitHub y solicitar al editor la retirada de contenido del repositorio.
 
-La finalidad es responder consultas jurídicas usando fuentes oficiales españolas, como el Boletín Oficial del Estado, el Poder Judicial, CENDOJ, el Tribunal Constitucional u otros organismos públicos españoles.
-
-## Fuentes externas
-
-Este GPT puede consultar servicios públicos oficiales, incluyendo:
-
-- Boletín Oficial del Estado.
-- Legislación consolidada del BOE.
-- Poder Judicial / CENDOJ.
-- Tribunal Constitucional.
-- Diarios oficiales españoles.
-- Organismos públicos españoles.
-
-## Conservación
-
-El creador de este GPT no almacena consultas, respuestas ni datos personales en sistemas propios externos.
-
-## Limitación de responsabilidad
-
-Lex España ofrece información jurídica orientativa basada en fuentes oficiales.
-
-No sustituye el asesoramiento profesional de un abogado, procurador, graduado social, fiscal, juez u otro profesional jurídico habilitado.
-
-## Contacto
-
-Para cualquier consulta sobre privacidad, puede contactarse con el creador a través del perfil asociado al GPT.
+Contacta con el editor mediante el [canal de soporte](SUPPORT.md).
